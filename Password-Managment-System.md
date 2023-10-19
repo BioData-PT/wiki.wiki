@@ -1,9 +1,3 @@
----
-title: Password Management System
-description: How to use Bitwarden
----
-
-import { Card, CardGrid } from '@astrojs/starlight/components';
 
 ## What do we use?
 
