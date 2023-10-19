@@ -15,17 +15,17 @@ You should have received an email prompting you to join an organisation, followi
 
 The Master Password is a very special password in the sense that it allows access to all other passwords you’ve been assigned, or added on your own. As such it is very important that you keep it safe and private, as it allows access to all other passwords. Bitwarden can help you create secure, unique passwords for all your other accounts but the Master Password should be one a safe one that you memorise. You can write it down (preferably on a piece of paper, not electronically) and keep it somewhere safe to help you memorise it, as long as you don’t leave it somewhere where others have access to it.
 
-<Card icon="warning" title="Your master account:">
-	* It is not transmissible, i.e. it is just yours
-	* Should be long and hard to guess, but easy for you to memorise
-	* Cannot be recovered
-</Card>
+> [!IMPORTANT]
+> **Your master password:**
+> * It is not transmissible, i.e. it is just yours
+> * Should be long and hard to guess, but easy for you to memorise
+> * Cannot be recovered
 
-<Card icon="information" title="Need help coming up with a strong password?">
-	Watch this video: [Free Security Awareness Chapter 4  - How To Create a Strong Password](https://youtu.be/TvrFpAFitQ0)
-</Card>
+> [!NOTE]
+> **Need help coming up with a strong password?**
+>
+> Watch [this video](https://youtu.be/TvrFpAFitQ0)
 
-Watch this video: Free Security Awareness Chapter 4  - How To Create a Strong Password 
 
 ## About password recoverability
 Please bear in mind that your Master Password cannot be recovered. There is no such thing as a “Forgot my Password” button because that will mostly defeat the purpose of a Password Manager. This software stores the passwords on the server in an encrypted form with the decryption key being derived from your Master Password (picture that all your passwords are stored in a physical safe and you’re the only one holding the key). If you loose your Master Password, your passwords are all gone and can’t be recovered. This is to assure that even if our password database is compromised, attackers can’t recover the passwords in it. For shared passwords in organizations, they are safe from people forgetting passwords as long as one of its members has access to them.
@@ -33,6 +33,4 @@ Please bear in mind that your Master Password cannot be recovered. There is no s
 ## BioData.pt Organisation
 Shared passwords are stored in an “Organisation”, which you can access by pressing “Organizations” on the top bar. They are organized into collections, for which different permissions can be set as to allow different people to access/alter passwords. When creating a new password you can choose which organisation and which collection should it be inserted into.
 
-Please read the documentation on organisations to help you to learn more about this topic: 
-
-Organizations | Bitwarden Help Center
+[Please read the documentation on organisations to help you to learn more about this topic.](https://bitwarden.com/help/about-organizations/)
