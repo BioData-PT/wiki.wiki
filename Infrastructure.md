@@ -13,3 +13,5 @@ VMs are hosted at Instituto Superior Técnico via [OpenStack](https://www.openst
 | --------|----------|--------|----------------|--------|
 | BioData.pt new portal | Drupal 10 | No | `/var/www/varbase` | `tecnico-4.vm.biodata.pt` |
 | eLab | eLabFTW | Yes | `/var/elabftw`, `/etc/elabftw.yml` | `tecnico-4.vm.biodata.pt` |
+| Bitwarden | Vaultwarden | Yes | `/srv/docker/vaultwarden` | `tecnico-4.vm.biodata.pt` |
+| MariaDB | MariaDB | No | `/var/lib/mysql` | `tecnico-4.vm.biodata.pt` |
