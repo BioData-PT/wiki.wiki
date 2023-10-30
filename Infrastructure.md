@@ -2,7 +2,7 @@
 VMs are hosted at Instituto Superior Técnico via [OpenStack](https://www.openstack.org) and are assigned an administrator, who is the contact person for issues related to that VM and is reponsible for maintaining it.
 
 > [!IMPORTANT]
-> VMs and their respective administrators are tracked [in this spreadsheet](https://docs.google.com/spreadsheets/d/1ErjMDeKWWMSIgS3ED2FcDgQgoFuH92oA53-7Y-RhtaE/edit?usp=sharing
+> VMs and their respective administrators are tracked [in this spreadsheet](https://docs.google.com/spreadsheets/d/1ErjMDeKWWMSIgS3ED2FcDgQgoFuH92oA53-7Y-RhtaE/edit?usp=sharing)
 
 ## If you are an administrator of a VM
 * You **MUST** keep system software and packages up-to-date.
