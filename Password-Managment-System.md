@@ -34,3 +34,29 @@ Please bear in mind that your Master Password cannot be recovered. There is no s
 Shared passwords are stored in an “Organisation”, which you can access by pressing “Organizations” on the top bar. They are organized into collections, for which different permissions can be set as to allow different people to access/alter passwords. When creating a new password you can choose which organisation and which collection should it be inserted into.
 
 [Please read the documentation on organisations to help you to learn more about this topic.](https://bitwarden.com/help/about-organizations/)
+
+## Using in your browser and devices
+
+Bitwarden works in most Browsers (e.g. Chrome, Firefox, Safari...) and Devices (Windows, macOS, iOS, Android...) and is able to keep an encrypted offline copy of your passwords and autofill login forms with your credentials. Start by going to the [Downloads page](https://bitwarden.com/download) and downloading the app for your device.
+
+## Configuring the Bitwarden app to work with BioData.pt Bitwarden
+
+By default, Bitwarden defaults to their commercial instance, that's not what you want, you want to connect to our instance. For that, you'll want to find the "Logging in using:" option under the Email address field, click on it, and select "Self-hosted"
+
+![CleanShot 2023-11-02 at 14 43 34](https://github.com/BioData-PT/wiki/assets/1360438/a09b7c80-cb3d-4a8a-ab72-cf7478dd038d)
+
+After that, a new modal will pop up, and you'll want to fill in the "Server URL" field with the address for the BioData.pt Bitwarden server: `https://bitwarden.biodata.pt`.
+
+![CleanShot 2023-11-02 at 14 45 53](https://github.com/BioData-PT/wiki/assets/1360438/4c07651a-98bd-4632-95db-13ecfc07f570)
+
+This is the only field you'll need to fill, if you see any other text fields, leave them blank. You can then press the 💾 button.
+
+After that, you may fill in the Email Address and Master Password form fields with your credentials and proceed to log in.
+
+## Autofill on PC
+
+If you're using the PC browser extension, every time you navigate to a website that Bitwarden has credentials stored for, a number will appear under the Bitwarden icon, corresponding to the number of different credentials for that website the app has stored in its Vault.
+
+![CleanShot 2023-11-02 at 14 52 25](https://github.com/BioData-PT/wiki/assets/1360438/52e5be7e-0f95-46d9-abdb-6b49f5da818e)
+
+If you click on it, you can select the credentials you want to log in with, alternatively you can use the keyboard shortcut <kbd>⌘</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd> on macOS, or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd> on Windows to autofill the login form. If you have multiple credentials available, pressing the shortcut again will cycle through the credentials available.
