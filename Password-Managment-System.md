@@ -59,4 +59,5 @@ If you're using the PC browser extension, every time you navigate to a website t
 
 ![CleanShot 2023-11-02 at 14 52 25](https://github.com/BioData-PT/wiki/assets/1360438/52e5be7e-0f95-46d9-abdb-6b49f5da818e)
 
-If you click on it, you can select the credentials you want to log in with, alternatively you can use the keyboard shortcut <kbd>⌘</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd> on macOS, or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd> on Windows to autofill the login form. If you have multiple credentials available, pressing the shortcut again will cycle through the credentials available.
+If you click on it, you can select the credentials you want to log in with, alternatively you can use the keyboard shortcut
+<kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd> on macOS, or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd> on Windows to autofill the login form. If you have multiple credentials available, pressing the shortcut again will cycle through the credentials available.
