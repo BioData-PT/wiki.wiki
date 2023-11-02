@@ -5,7 +5,7 @@ From now on, we will use a password management system called Bitwarden (or Vault
 
 ## How to use it?
 
-You can go to https://bitwarden.biodata.pt and manage your password vault in your browser. However, Bitwarden is more useful when installed as a browser extension or a smartphone app. You can find information on how to download their clients here: Install and Sync All of Your Devices | Bitwarden .
+You can go to https://bitwarden.biodata.pt and manage your password vault in your browser. However, Bitwarden is more useful when installed as a browser extension or a smartphone app. You can find information on using Bitwarden on your devices [on the "Using in your browser and devices" section](#using-in-your-browser-and-devices).
 
 ## Creating an account and logging in
 
