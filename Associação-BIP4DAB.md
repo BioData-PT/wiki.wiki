@@ -6,6 +6,7 @@
 |------|------|------------|
 | President | Miguel Rocha | UMinho |
 | Vice-President | Cátia Pesquita | Ciências ULisboa |
+| Vice-President | Irina Moreira | CNC - UCoimbra |
 | Member | Cymon Cox | CCMAR |
 | Member | José Luís Oliveira | IST | UA |
 
@@ -24,8 +25,8 @@
 | Role | Name | Instituion |
 |------|------|------------|
 | President | Ricardo Leite | IGC |
-| First Secretary | |
-| Second Secretary | |
+| First Secretary | Susana Vinga | INESC-ID |
+| Second Secretary | Isabel Rocha | UNL |
 
 ### Members
 
