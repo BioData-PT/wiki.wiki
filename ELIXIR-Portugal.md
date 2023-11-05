@@ -11,4 +11,9 @@
 | Technical Coordinator | [Sérgio Matos](mailto:aleixomatos@ua.pt) | UA |
 | Deputy Technical Coordinator | [Jorge Oliveira](mailto:jorge.oliveira@tecnico.ulisboa.pt) | IST |
 | Training Coordinator | [Tiago Paixão](mailto:tpaixao@igc.gulbenkian.pt) | IGC |
-| ELIXIR Board Member | [Isabel Rocha](mailto:irocha@itqb.unl.pt) | ITQB NOVA |
+
+## Portugal ELIXIR Board Members
+
+| Funding Agency | Person | Role
+| FCT | Marta Abrantes | Funding Agency Representative
+| FCT | Miguel Rocha | Scientific Prepresentative
