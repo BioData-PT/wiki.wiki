@@ -12,7 +12,7 @@
 | Deputy Technical Coordinator | [Jorge Oliveira](mailto:jorge.oliveira@tecnico.ulisboa.pt) | IST |
 | Training Coordinator | [Tiago Paixão](mailto:tpaixao@igc.gulbenkian.pt) | IGC |
 
-## ELIXIR Board Members
+## ELIXIR Board Members Representing Portugal
 
 | Funding Agency | Person | Role |
 |------|--------|-------------|
