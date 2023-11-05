@@ -1,0 +1,45 @@
+# Governance
+
+## Administration Council
+
+| Role | Name | Institution
+|------|------|------------|
+| President | Miguel Rocha | UMinho |
+| Vice-President | Cátia Pesquita | Ciências ULisboa |
+| Member | Cymon Cox | CCMAR |
+| Member | José Luís Oliveira | IST | UA |
+
+## Fiscal Council
+
+| Role | Name |
+|------|------|
+| President | |
+| Member | |
+| Member | |
+
+## General Assembly
+
+### Board
+
+| Role | Name | Instituion |
+|------|------|------------|
+| President | Ricardo Leite | IGC |
+| First Secretary | |
+| Second Secretary | |
+
+### Members
+
+| Institution | Representative |
+|-------------|----------------|
+| CCMAR | [Adelino Canário](mailto:acanario@ualg.pt) |
+| CIIMAR | [Filipe Castro](mailto:filipe.castro@ciimar.up.pt) |
+| Ciências ULisboa | [Cátia Pesquita](mailto:clpesquita@fc.ul.pt)
+| iBET | [Inês Isidro](mailto:iaisidro@ibet.pt) |
+| IGC | [Ricardo Leite](mailto:rleite@igc.gulbenkian.pt) |
+| iMM | [Daniel Silva](mailto:daniel.silva@medicina.ulisboa.pt) |
+| INESC | [Susana Vinga](mailto:susanavinga@tecnico.ulisboa.pt) |
+| IST | [Fernando Mira](mailto:fernando.silva@tecnico.ulisboa.pt) |
+| UA | [José Luis Oliveira](mailto:jlo@ua.pt) |
+| UC | [Irina Moreira](mailto:irina.moreira@cnc.uc.pt) |
+| UMinho | [Sandra Paiva](mailto:spaiva@reitoria.uminho.pt) |
+| NOVA | [Isabel Rocha](mailto:irocha@unl.pt) |
