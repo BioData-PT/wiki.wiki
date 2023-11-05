@@ -43,3 +43,15 @@
 | UC | [Irina Moreira](mailto:irina.moreira@cnc.uc.pt) |
 | UMinho | [Sandra Paiva](mailto:spaiva@reitoria.uminho.pt) |
 | NOVA | [Isabel Rocha](mailto:irocha@unl.pt) |
+
+## External Advisory Board
+
+| Role | Name | Affiliation | Role at Affiliation |
+|------|------|-------------|---------------------|
+| Chair | Jaap Heringa | ELIXIR Netherlands | Head of Node |
+| Member | Frederik Coppens | ELIXIR Belgium | Head of Node | 
+| Member | Luciano Milanesi | CNR - National Research Council, Italy | Consultant |
+| Member | Cristina Marques | RAIZ - The Navigator Company | Head of Research |
+| Member | Emília Monteiro | PtCRIN - Portuguese Clinical Research Infrastructure Network / NMS - NOVA Medical School | National Coordinator / Full Professor |
+
+</div></b>
