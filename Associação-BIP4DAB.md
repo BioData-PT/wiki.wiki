@@ -52,6 +52,6 @@
 | Member | Frederik Coppens | ELIXIR Belgium | Head of Node | 
 | Member | Luciano Milanesi | CNR - National Research Council, Italy | Consultant |
 | Member | Cristina Marques | RAIZ - The Navigator Company | Head of Research |
-| Member | Emília Monteiro | PtCRIN - Portuguese Clinical Research Infrastructure Network / NMS - NOVA Medical School | National Coordinator / Full Professor |
+| Member | Emília Monteiro | PtCRIN - Portuguese Clinical Research Infrastructure Network / NMS | National Coordinator / Full Professor |
 
 </div></b>
