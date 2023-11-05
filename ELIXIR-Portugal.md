@@ -15,5 +15,6 @@
 ## ELIXIR Board Members
 
 | Funding Agency | Person | Role |
+|------|--------|-------------|
 | FCT | Marta Abrantes | Funding Agency Representative |
 | FCT | Miguel Rocha | Scientific Representative |
