@@ -8,7 +8,7 @@
 | Deputy Head of Node | [Inês Chaves](mailto:ineschaves@biodata.pt) | BioData.pt |
 | Node Coordinator | [Mariana de Freitas](mailto:marianadefreitas@biodata.pt) | BioData.pt |
 | Deputy Node Coordinator | [Gil Poiares-Oliveira](mailto:gil.oliveira@tecnico.ulisboa.pt) | INESC-ID |
-| Technical Coordinator |  |  |
+| Technical Coordinator | [Sérgio Matos](mailto:aleixomatos@ua.pt) | UA |
 | Deputy Technical Coordinator | [Jorge Oliveira](mailto:jorge.oliveira@tecnico.ulisboa.pt) | IST |
 | Training Coordinator | [Tiago Paixão](mailto:tpaixao@igc.gulbenkian.pt) | IGC |
 | ELIXIR Board Member | [Isabel Rocha](mailto:irocha@itqb.unl.pt) | ITQB NOVA |
