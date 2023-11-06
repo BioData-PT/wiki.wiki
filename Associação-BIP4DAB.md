@@ -14,7 +14,7 @@
 
 | Role | Name | Institution |
 |------|------|-------------|
-| President | João Oliveira, ROC | BSO & Associados - SROC |
+| President | João Oliveira, ROC | BBO & Associados - SROC |
 | Member | [Maria de Fátima Duarte](mailto:[fatima.duarte@cebal.pt](mailto:fatima.duarte@cebal.pt)) | CEBAL |
 | Member | [Luís Castro](mailto:filipe.castro@ciimar.up.pt) | CIIMAR |
 
