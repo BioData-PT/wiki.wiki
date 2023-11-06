@@ -1,3 +1,13 @@
+# Basic information
+
+Legal name: Associação BIP4DAB
+
+NIPC: 516416120
+
+Tax ID: PT516416120
+
+Address: Rua da Quinta Grande, 6, 2780-156 Oeiras, Portugal
+
 # Governance
 
 ## Administration Council
