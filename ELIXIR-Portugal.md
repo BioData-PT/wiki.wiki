@@ -17,4 +17,4 @@
 | Funding Agency | Person | Role |
 |------|--------|-------------|
 | FCT | Marta Abrantes | Funding Agency Representative |
-| FCT | Miguel Rocha | Scientific Representative |
+| FCT | [Miguel Rocha](mailto:mrocha@di.uminho.pt) | Scientific Representative |
