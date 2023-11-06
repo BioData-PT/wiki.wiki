@@ -1,0 +1,1 @@
+© 2023 Associação BIP4DAB. All rights reserved. NIPC 516416120.
