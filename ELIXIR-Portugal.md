@@ -16,5 +16,5 @@
 
 | Funding Agency | Person | Role |
 |------|--------|-------------|
-| FCT | [Marta Abrantes](Marta.Abrantes@fct.pt) | Funding Agency Representative |
+| FCT | [Marta Abrantes](mailto:Marta.Abrantes@fct.pt) | Funding Agency Representative |
 | FCT | [Miguel Rocha](mailto:mrocha@di.uminho.pt) | Scientific Representative |
