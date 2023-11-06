@@ -6,7 +6,7 @@
 |------|------|------------|
 | President | Miguel Rocha | UMinho |
 | Vice-President | Cátia Pesquita | Ciências ULisboa |
-| Vice-President | Irina Moreira | CNC - UCoimbra |
+| Vice-President | Irina Moreira | CNC-UC |
 | Member | Cymon Cox | CCMAR |
 | Member | José Luís Oliveira | IST | UA |
 
@@ -26,7 +26,7 @@
 |------|------|------------|
 | President | Ricardo Leite | IGC |
 | First Secretary | Susana Vinga | INESC-ID |
-| Second Secretary | Isabel Rocha | UNL |
+| Second Secretary | Isabel Rocha | NOVA |
 
 ### Members
 
@@ -38,7 +38,7 @@
 | iBET | [Inês Isidro](mailto:iaisidro@ibet.pt) |
 | IGC | [Ricardo Leite](mailto:rleite@igc.gulbenkian.pt) |
 | iMM | [Daniel Silva](mailto:daniel.silva@medicina.ulisboa.pt) |
-| INESC | [Susana Vinga](mailto:susanavinga@tecnico.ulisboa.pt) |
+| INESC-ID | [Susana Vinga](mailto:susanavinga@tecnico.ulisboa.pt) |
 | IST | [Fernando Mira](mailto:fernando.silva@tecnico.ulisboa.pt) |
 | UA | [José Luis Oliveira](mailto:jlo@ua.pt) |
 | UC | [Irina Moreira](mailto:irina.moreira@cnc.uc.pt) |
@@ -54,5 +54,3 @@
 | Member | Luciano Milanesi | CNR - National Research Council, Italy | Consultant |
 | Member | Cristina Marques | RAIZ - The Navigator Company | Head of Research |
 | Member | Emília Monteiro | PtCRIN - Portuguese Clinical Research Infrastructure Network / NMS | National Coordinator / Full Professor |
-
-</div></b>
