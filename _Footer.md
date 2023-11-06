@@ -1,1 +1,1 @@
-© 2023 Associação BIP4DAB. All rights reserved. NIPC 516416120.
+© 2023 Associação BIP4DAB | R. da Quinta Grande, 6, 2780-156 Oeiras, Portugal | NIPC 516416120
