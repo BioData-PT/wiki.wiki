@@ -1,16 +1,14 @@
-# BioData.pt Survey
-
 [BioData.pt Survey](https://survey.biodata.pt) is BioData.pt's instance of [LimeSurvey](https://limesurvey.org), a free and open source versatile survey software that ensures respondents' data privacy stays within BioData.pt servers.
 
 Service URL: https://survey.biodata.pt
 
 Administration panel: https://survey.biodata.pt/admin
 
-## Access
+# Access
 
 To manage surveys, access the [administration panel](https://survey.bidoata.pt/survey) and log in using your assigned username and password. Your username is, generally your `@biodata.pt` email address. If you can't remember it, request to reset your password.
 
-## View current surveys
+# View current surveys
 
 From the administration panel homepage, select the "List surveys" option.
 !["List surveys" panel](https://github.com/BioData-PT/wiki/assets/1360438/8b42297e-100b-4692-9354-66fc585468b2)
