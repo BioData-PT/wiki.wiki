@@ -1,7 +1,7 @@
 
 ## What do we use?
 
-From now on, we will use a password management system called Bitwarden (or Vaultwarden), feel free to browse their website to know more about the product and, if you need any help, please read up on the documentation available on their Help Center. There, you’ll find many resources to help you use and familiarise yourself with the product.
+From now on, we will use a password management system called [Bitwarden](https://bitwarden.com) (or Vaultwarden), feel free to browse their website to know more about the product and, if you need any help, please read up on the documentation available on their Help Center. There, you’ll find many resources to help you use and familiarise yourself with the product.
 
 ## How to use it?
 
