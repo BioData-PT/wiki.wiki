@@ -26,7 +26,7 @@ Address: Rua da Quinta Grande, 6, 2780-156 Oeiras, Portugal
 |------|------|-------------|
 | President | João Oliveira, ROC | BBO & Associados - SROC |
 | Member | [Maria de Fátima Duarte](mailto:[fatima.duarte@cebal.pt](mailto:fatima.duarte@cebal.pt)) | CEBAL |
-| Member | [Luís Castro](mailto:filipe.castro@ciimar.up.pt) | CIIMAR |
+| Member | [Filipe Castro](mailto:filipe.castro@ciimar.up.pt) | CIIMAR |
 
 ## General Assembly
 
